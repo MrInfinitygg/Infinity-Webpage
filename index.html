@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INFINITY | Blender renders and game streams</title>
+  <meta name="description" content="INFINITY showcases cinematic Blender renders and live game streams.">
+  <meta name="theme-color" content="#07050D">
+  <link rel="icon" type="image/png" href="Infinity_Logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="INFINITY home">
+      <img src="Infinity_Logo.png" alt="infinity logo" width="28" height="28">
+      <span>INFINITY</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#renders">Renders</a>
+      <a href="#streams">Streams</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: full-screen frame with an anamorphic light streak -->
+    <section class="hero">
+      <div class="frame">
+        <div class="glow"></div>
+        <div class="streak"></div>
+        <img class="hero-logo" src="Infinity_Logo.png" alt="INFINITY logo">
+        <h1>INFINITY</h1>
+        <p class="tagline">Blender renders and game streams, made to be watched on a big screen.</p>
+        <div class="cta">
+          <a class="btn primary" href="#renders">Watch the renders</a>
+          <a class="btn ghost" href="#streams">Join the stream</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RENDERS -->
+    <section class="section" id="renders">
+      <div class="head">
+        <h2>Renders</h2>
+        <p>3D scenes and animations built in Blender. Select a film to play it here.</p>
+      </div>
+      <div class="featured" id="featured"></div>
+      <div class="grid" id="renderGrid"></div>
+      <p class="more"><a id="youtubeLink" href="#" target="_blank" rel="noopener">See every render on YouTube</a></p>
+    </section>
+
+    <!-- STREAMS -->
+    <section class="section alt" id="streams">
+      <div class="head">
+        <h2>Streams</h2>
+        <p>Live on Twitch, with the best moments saved to YouTube.</p>
+      </div>
+      <div class="twitch" id="twitchBox"></div>
+      <h3 class="sub">Stream highlights</h3>
+      <div class="grid" id="streamGrid"></div>
+      <p class="more"><a id="twitchLink" href="#" target="_blank" rel="noopener">Follow INFINITY on Twitch</a></p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about-text">
+        <h2>About INFINITY</h2>
+        <p>INFINITY is a one-person studio for 3D art and gaming content. I model, light and render scenes in Blender, and I stream the games I love.</p>
+        <p>Every project aims at the same feeling: a wide frame, deep shadows and one strong source of light.</p>
+        <ul class="facts">
+          <li><strong>Tools</strong> Blender, Cycles, EEVEE</li>
+          <li><strong>Streams</strong> Twitch</li>
+          <li><strong>Films</strong> YouTube</li>
+        </ul>
+      </div>
+      <img class="about-logo" src="Infinity_Logo.png" alt="" aria-hidden="true">
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt contact" id="contact">
+      <h2>Work with INFINITY</h2>
+      <p>Commissions, collaborations and business enquiries are welcome.</p>
+      <a class="btn primary" id="emailLink" href="#">Send an email</a>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> INFINITY. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
