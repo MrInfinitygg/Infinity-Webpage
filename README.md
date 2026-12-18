@@ -2,7 +2,7 @@
 
 The official website of **INFINITY**, a showcase for cinematic Blender renders and game streams.
 
-**Live site:** https://YOUR_USERNAME.github.io/YOUR_REPO_NAME
+**Live site:** https://mrinfinitygg.github.io/Infinity-Webpage/
 
 ## About
 
@@ -55,8 +55,4 @@ If you find my work, name or logo used without permission, please get in touch. 
 
 ## Contact
 
-- Email: YOUR_EMAIL@example.com
-- YouTube: https://www.youtube.com/@YOUR_CHANNEL
-- Twitch: https://www.twitch.tv/YOUR_TWITCH_CHANNEL
-- TikTok: https://www.tiktok.com/@YOUR_HANDLE
-- GitHub: https://github.com/YOUR_USERNAME
+- Email: pubudushan08@gmail.com
